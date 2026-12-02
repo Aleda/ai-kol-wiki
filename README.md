@@ -30,12 +30,12 @@
 <!-- STATS:BLOCK:START -->
 ## 📊 数据统计
 
-> 自动生成于 2026-11-25（每次 CI 构建刷新）。
+> 自动生成于 2026-12-02（每次 CI 构建刷新）。
 
 | 指标 | 数量 |
 |---|---|
-| 视频转录稿 | 220 |
-| 人物页 | 190 |
+| 视频转录稿 | 221 |
+| 人物页 | 192 |
 | 主题页 | 16 |
 | 关注频道 | 11（活跃 11） |
 
@@ -47,7 +47,7 @@
 | a16z (Andreessen Horowitz) | 52 |
 | All-In Podcast (Chamath, Sacks, Friedberg, Calacanis) | 28 |
 | No Priors (Sarah Guo & Elad Gil) | 21 |
-| 张小珺（商业访谈录） | 19 |
+| 张小珺（商业访谈录） | 20 |
 | Dwarkesh Patel | 13 |
 | 月球大叔（Uncle Moon） | 12 |
 | Lex Fridman | 10 |
