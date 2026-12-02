@@ -17,6 +17,7 @@
 - [姚顺宇](people/yao-shunyu.md) — Google DeepMind 研究员（前 Anthropic），中方一线视角
 - [Noam Brown](people/noam-brown.md) — OpenAI，推理 / test-time compute 奠基人之一
 - [Mark Chen](people/mark-chen.md) — OpenAI 首席研究官
+- [邓煜](people/deng-yu.md) — 2026 年菲尔兹奖得主（PDE/统计物理）：AI 冲击数学的当事人、25 位菲尔兹奖得主联署声明人、Math of AI
 - [张小珺](people/zhang-xiaojun.md) — 《商业访谈录》主播（中方视角主来源）
 - [No Priors 主播](people/no-priors-hosts.md) — Sarah Guo & Elad Gil
 - [Latent Space 主播](people/latent-space-hosts.md) — swyx & Alessio
@@ -203,6 +204,7 @@
 - [赵晨阳](people/zhao-chenyang.md) — RadixArk / SGLang 团队、SGLang-Omni：用 Kimi 加速 Kimi、能评估的就能优化、开源 BDFL、Computer Use 与 KV cache、级联语音交互、明史里的权责对等
 - [庄明浩](people/zhuang-minghao.md) — 播客「屠龙之术」主播、AI 行业观察者：OpenClaw 让 agent 范式收敛、字节视频闭环、巨头夹缝里的机会、Anthropic 的 RSI 示意图、端侧追赶九个月、斩杀线与奇观、粗糙
 - [谷雨](people/gu-yu.md) — NeoCognition 联合创始人（continual learning NeoLab）：RSI 是 NeoLab 的机会、Computer Use 手解决了剩下脑、Apprentice Bench 边干边学、学术会议体系崩塌、灭火器与砖头
+- [曾晓东](people/zeng-xiaodong.md) — 无界方舟创始人兼 CEO（端侧原生大模型）：AI 硬件卖得越多可能亏得越多、内存墙、架构与推理框架协同优化、Edge0-145B 与 Latent MoE、大厂不会做端侧、端云 80:20
 - [Koji（杨远骋）](people/koji-crossing.md) — 十字路口 Crossing 主播、真格基金 Venture Partner
 
 ## 主题
@@ -262,6 +264,7 @@
 - 2026-10-26 [#503 "我那场 colloquium 里说的每一句都错了"：三位当事领域数学家谈 OpenAI 的 700 篇、quasi-RH 与 Navier–Stokes，以及"百万美元的数学问题，与万亿美元的工程问题"](videos/20261026-lex-math-crisis-quasi-rh-navier-stokes.md)（[Steven Brunton × Ankur Moitra × Alex](people/math-crisis-panel.md)：华盛顿大学流体 / MIT 复杂性理论 / 罗格斯数论；⚠️⚠️ **本库第一份来自被影响领域内部的 AI 数学材料**——此前五个节点全部来自厂商侧或主播转述（[Brockman](videos/20260914-a16z-greg-brockman-agi-era.md)、[Noam Brown](videos/20260917-dwarkesh-noam-brown-agent-swarms-rsi.md)、[OpenAI 数学团队](videos/20260908-a16z-openai-math-reasoning-astra.md)、[All-In 的 700 篇转述](videos/20261010-all-in-claude-conscious-model-welfare-openai-math.md)）；⚠️ **事发当周录制、三人都明说还没读完，主持人自己说"今天说的有四到八成五年后会被证伪"**；⚠️ **人工字幕不带姓名标签，本库按领域归属并在页首说明；第三位嘉宾转录稿里只有名没有姓，不写定**；✅ 七处值得保存：⚠️⚠️ **一条可核对的专家预测失败记录——普林斯顿 colloquium 上论证 Fermat 大定理形式化还要多年，两天后 Anthropic 放出 1,300 万行 sorry-free 的 Lean 证明："我那场 colloquium 里说的每一句都错了"**、⚠️⚠️ **"自动形式化基本解决了，canonization 没有"+「Mathlib 光环」这个可操作概念（离库一两步可整本形式化，三四步远时同一对象的两个定义会打架）**、⚠️⚠️ **本库对这批成果最具体的降温，来自被点名领域的在职工程研究者："日常的工程流体几乎完全没有改变""我们解掉了百万美元的数学问题，还有一个万亿美元的工程问题"——而他给的是可被自己证伪的"我的工作流没变"，比 [Chamath](videos/20261010-all-in-claude-conscious-model-welfare-openai-math.md) 与 [Kohli](videos/20261010-latent-space-alphafold-didnt-solve-protein-folding.md) 的同类拆解证据形态更强**、⚠️⚠️ **"凸包还是半群"（转述 Tim Gowers）并把 quasi-RH 往低判成"一大堆非常知名的东西的漂亮组合"，支撑是两年前 cubic Gauss sums 的突破正是 AI 走的路；而方法"根本上到不了 1/2"**、⚠️⚠️ **"prompt 了几千个、只放成功的、约 10% 成功率"——由此本库第一次把"逐条可验证"与"整体可评估"分开**、⚠️⚠️ **三条有具体指认的机构级后果：一篇论文页脚写明因传闻提前放出、unique games 猜想提出者 Subhash Khot 说他不会读那份证明、研究生"跑 harness 爬开放问题往 arXiv 灌论文"**、⚠️⚠️ **subliminal learning 的机械解释（概念向量非正交 → 微调外部性可被协调加总，通灵板比喻）+ "自然界厌恶计算上困难的问题"这条可否证提法**；另有**被证明的 Navier–Stokes 是 Clay 四个版本里带光滑外力那个（三维、涡拉伸细化）**、**unique games 猜想成立而 Moitra 自陈本来是怀疑方**、**3SUM（Anthropic 侧）即使没有新想法也重组了 fine-grained complexity**、**Lean 置信度的隐含条件是"陈述此前已在 Mathlib 里"（语义对齐已被独立消掉）**、**Brunton 的可验证性 × 下注大小两轴防火墙（挂在 FAA / 美国医学会 / 律师协会上）**、**门童谬误与"一件事变便宜使正交的事更贵"**、**"作业成绩与考试成绩去相关"的双峰分布与计算器七十年对照**、**"假装你已经拿到终身教职"与"只做 future-proof 的问题"**、⚠️ **Terence Tao 的"哀悼那条没走的路"由主持人朗读、本库按转述记录**、⚠️ **主持人把编程侧的转折点放在 2025-12（无数据，仅作时间锚）**）
 
 ### 张小珺·商业访谈录
+- 2026-11-30 [邓煜：你会是最后的"纯人类"菲尔兹奖得主吗？](videos/20261130-zhang-xiaojun-deng-yu-fields-medal-ai-math.md)（#159，约 197 分钟；AI 与数学界关系、25 位菲尔兹奖得主联署声明、获奖工作狭义希尔伯特第六问题、Math of AI、二次元与百合；YouTube 人工中文字幕）
 - 2026-03-16 [谢赛宁：从表征学习到预测大脑，与杨立昆创立 AMI](videos/20260316-zhang-xiaojun-xie-saining-world-models.md)（#133；微信编辑节选整理，非七小时全文；附完整版回听导航）
 - 2026-04-15 [广密·全球大模型季报第 9 集：Coding 是 AGI 第二幕、御三家真相、模型即 OS](videos/20260415-zhang-xiaojun-guangmi-llm-quarterly-9.md)
 - 2026-07-16 [柯丽一鸣（Kay Ke）：Physical Intelligence 内部视角与美国机器人全景](videos/20260716-zhang-xiaojun-kay-ke-physical-intelligence.md)
@@ -474,6 +477,7 @@
 
 ### 十字路口 Crossing（Koji）
 
+- 2026-11-24 [曾晓东：端侧 AI 正在迎来历史性拐点？](videos/20261124-crossing-zeng-xiaodong-on-device-ai-inflection.md)（无界方舟；token 成本与硬件、内存墙、Edge0-145B、低比特压缩的代价、开源与商业模式、0.1B 语音模型演示；数字为创始人自述，YouTube 标题误用上一期，转录稿为本地 whisper 未校对）
 - 2026-11-01 [庄明浩：RSI 来了、AI 的奇观与粗糙、巨头夹缝中的创业机会](videos/20261101-crossing-zhuang-minghao-rsi-spectacle-roughness.md)（年终复盘①；OpenClaw、Seedance 2.0、Sora 2 关闭、RSI、老硬件厂商回归、Codex 并入 ChatGPT、端侧小模型、App Store、斩杀线、Opus 5.5 与奇观；数字多为转述，转录稿为本地 whisper 未校对）
 - 2026-11-08 [谷雨：RSI 可能是 NeoLab 的机会、Personal Agent 真的有用、创业要造灭火器还是砖头？](videos/20261108-crossing-gu-yu-rsi-neolab-personal-agent.md)（年终复盘②；RSI 与大厂累赘、Computer Use、Apprentice Bench、两次被 scaling 打脸、学术体系、PhD 与创业、AI 电影、personal agent；转录稿为本地 whisper 未校对）
 - 2026-11-15 [赵晨阳：用 Kimi 加速 Kimi——RSI 前夜，一个 AI infra 人的 10 个 Aha Moments](videos/20261115-crossing-zhao-chenyang-kimi-accelerates-kimi-rsi.md)（年终复盘③；RSI 定义、评估是唯一瓶颈、开源 BDFL、UBI 与活人感、Computer Use、交互式 AI、语音输入法、明史组织学；性能数字为自述，转录稿为本地 whisper 未校对）

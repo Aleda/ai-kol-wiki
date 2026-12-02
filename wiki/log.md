@@ -3418,3 +3418,11 @@ YouTube 视频（9J1iZuOUbx8）无字幕，取小宇宙同期音频（41 分钟�
 ## 2026-11-25 — 摄取十字路口 / 庄明浩（年终复盘①）
 
 YouTube 视频（u89m4_yMI3A）无字幕，取小宇宙同期音频（53 分钟）用 mlx-whisper 本地转录；开头 30 秒为幻觉文字已删除，Koji 开场白缺失。新增[视频页](videos/20261101-crossing-zhuang-minghao-rsi-spectacle-roughness.md)（含 Highlights）和[庄明浩人物页](people/zhuang-minghao.md)，更新 Koji、谷雨、赵晨阳页面的交叉链接，回填 AI for AI、AI 商业化、LLM 安全三个主题，更新目录。年终复盘系列三期至此全部收录。
+
+## 2026-11-25 — 摄取十字路口 / 曾晓东（无界方舟）
+
+YouTube 视频（z0SlQs9MMuQ）无字幕，且标题误用了上一期赵晨阳的标题（简介与时长与本期一致），以小宇宙标题为准；取小宇宙同期音频（68 分钟）用 mlx-whisper 本地转录。新增[视频页](videos/20261124-crossing-zeng-xiaodong-on-device-ai-inflection.md)（含 Highlights）和[曾晓东人物页](people/zeng-xiaodong.md)，回填 AI 算力与基础设施、AI 商业化、开源基础设施三个主题，更新 Koji 页面与目录。
+
+## 2026-12-02 — 摄取张小珺 #159 / 邓煜
+
+YouTube 提供人工中文字幕，用 fetch.py --lang zh-Hans 直接抓取，覆盖全片 197 分钟。新增[视频页](videos/20261130-zhang-xiaojun-deng-yu-fields-medal-ai-math.md)（含 Highlights）和[邓煜人物页](people/deng-yu.md)，回填 AI 与科学发现、AI 与教育两个主题，更新张小珺人物页和目录。
