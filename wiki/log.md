@@ -3426,3 +3426,7 @@ YouTube 视频（z0SlQs9MMuQ）无字幕，且标题误用了上一期赵晨阳�
 ## 2026-12-02 — 摄取张小珺 #159 / 邓煜
 
 YouTube 提供人工中文字幕，用 fetch.py --lang zh-Hans 直接抓取，覆盖全片 197 分钟。新增[视频页](videos/20261130-zhang-xiaojun-deng-yu-fields-medal-ai-math.md)（含 Highlights）和[邓煜人物页](people/deng-yu.md)，回填 AI 与科学发现、AI 与教育两个主题，更新张小珺人物页和目录。
+
+## 2026-12-04 — 摄取跨国串门儿计划 #848 / Katelyn Lesse（译自 The Pragmatic Engineer）
+
+原版为 The Pragmatic Engineer · How Anthropic builds software in 2026 with Katelyn Lesse（2026-11-25），小宇宙为中文 AI 配音翻译版。音频用 mlx-whisper 本地转录。新增[视频页](videos/20261130-transnational-visit-katelyn-lesse-anthropic-software-2026.md)（含 Highlights）和[Katelyn Lesse 人物页](people/katelyn-lesse.md)，回填 LLM 实用方法论、AI 与就业、AI 算力与基础设施三个主题，更新目录。新频道 slug 为 `transnational-visit`，source id 为小宇宙 eid。该播客是翻译搬运频道，未加入 watchlist。

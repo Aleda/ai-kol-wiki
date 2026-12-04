@@ -206,6 +206,7 @@
 - [谷雨](people/gu-yu.md) — NeoCognition 联合创始人（continual learning NeoLab）：RSI 是 NeoLab 的机会、Computer Use 手解决了剩下脑、Apprentice Bench 边干边学、学术会议体系崩塌、灭火器与砖头
 - [曾晓东](people/zeng-xiaodong.md) — 无界方舟创始人兼 CEO（端侧原生大模型）：AI 硬件卖得越多可能亏得越多、内存墙、架构与推理框架协同优化、Edge0-145B 与 Latent MoE、大厂不会做端侧、端云 80:20
 - [Koji（杨远骋）](people/koji-crossing.md) — 十字路口 Crossing 主播、真格基金 Venture Partner
+- [Katelyn Lesse](people/katelyn-lesse.md) — Anthropic Claude 平台工程负责人：Rust 重写、影子流量验证、80% PR 未逐行细读、Claude 接值班告警、取消编程面试
 
 ## 主题
 
@@ -481,3 +482,7 @@
 - 2026-11-01 [庄明浩：RSI 来了、AI 的奇观与粗糙、巨头夹缝中的创业机会](videos/20261101-crossing-zhuang-minghao-rsi-spectacle-roughness.md)（年终复盘①；OpenClaw、Seedance 2.0、Sora 2 关闭、RSI、老硬件厂商回归、Codex 并入 ChatGPT、端侧小模型、App Store、斩杀线、Opus 5.5 与奇观；数字多为转述，转录稿为本地 whisper 未校对）
 - 2026-11-08 [谷雨：RSI 可能是 NeoLab 的机会、Personal Agent 真的有用、创业要造灭火器还是砖头？](videos/20261108-crossing-gu-yu-rsi-neolab-personal-agent.md)（年终复盘②；RSI 与大厂累赘、Computer Use、Apprentice Bench、两次被 scaling 打脸、学术体系、PhD 与创业、AI 电影、personal agent；转录稿为本地 whisper 未校对）
 - 2026-11-15 [赵晨阳：用 Kimi 加速 Kimi——RSI 前夜，一个 AI infra 人的 10 个 Aha Moments](videos/20261115-crossing-zhao-chenyang-kimi-accelerates-kimi-rsi.md)（年终复盘③；RSI 定义、评估是唯一瓶颈、开源 BDFL、UBI 与活人感、Computer Use、交互式 AI、语音输入法、明史组织学；性能数字为自述，转录稿为本地 whisper 未校对）
+
+### 跨国串门儿计划
+
+- 2026-11-30 [Katelyn Lesse：Anthropic 在 2026 年如何构建软件](videos/20261130-transnational-visit-katelyn-lesse-anthropic-software-2026.md)（#848，译自 The Pragmatic Engineer；Rust 重写、影子流量、agent 评审与值班、Claude Managed Agents、取消编程面试、工程师身份危机；中文 AI 配音翻译版，转录稿未校对）
