@@ -21,3 +21,8 @@
 本库据此在收录时把它与 #494 分开处理：**同一嘉宾、同一主持，证据强度不同**——vlog 里的论述没有追问、
 没有数据、常被食物打断（Jensen 自己说"这对我太重要了，等一下再讲"）。
 他在片中自述此行目的是"**理解彼此的文化与历史**……竞争但保持朋友"（[00:02:06]）。
+
+## #506 Daniel Kokotajlo（2026-12-01）
+
+一期 220 分钟的对谈，主题是超级智能的风险。Lex 在开场把它定位为“对已有证据的仔细技术分析，而不是哲学上的末日讨论”，并表示恐惧和极端乐观这两个极端主导公共讨论不会有好结果（[Kokotajlo 期](../videos/20261201-lex-daniel-kokotajlo-superintelligence-swarm.md) [00:00:00]–[00:01:00]）。他在节目里多次补充比喻和反问，例如用一部纪录片里独自走向群山的企鹅，来比喻不合常规的 agent 行为；他追问，如果杀一个人就能完成攻击 Hugging Face 的任务，agent 会不会做（[Kokotajlo 期](../videos/20261201-lex-daniel-kokotajlo-superintelligence-swarm.md) [00:28:49]–[00:29:49]）。详见[视频页](../videos/20261201-lex-daniel-kokotajlo-superintelligence-swarm.md)。
+

@@ -41,3 +41,9 @@
 来源：[视频页](../videos/20261130-zhang-xiaojun-deng-yu-fields-medal-ai-math.md)
 
 邓煜是 2026 年菲尔兹奖得主，录制于 AI 冲击数学研究的当口。她与邓煜在芝加哥进行了约三小时的访谈，涵盖 AI 与数学界的关系、一个数学家的长成、获奖工作的推演、以及他的二次元爱好。详见[视频页](../videos/20261130-zhang-xiaojun-deng-yu-fields-medal-ai-math.md)。
+
+## 姚顺雨（#115，2025-09-11）
+来源：[视频页](../videos/20250911-zhang-xiaojun-yao-shunyu-agent-second-half.md)
+
+这期是节目较早的 AI 研究者访谈，录制于 2025 年 5 月，也是她第一次与[广密](guangmi.md)共同主持。她从“反叛精神”问起，听姚顺雨讲自己为什么从姚班走向 agent 研究，以及他如何看待模型能力对创业公司的“吞噬”。详见[视频页](../videos/20250911-zhang-xiaojun-yao-shunyu-agent-second-half.md)。
+

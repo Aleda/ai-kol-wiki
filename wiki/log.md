@@ -3430,3 +3430,12 @@ YouTube 提供人工中文字幕，用 fetch.py --lang zh-Hans 直接抓取，�
 ## 2026-12-04 — 摄取跨国串门儿计划 #848 / Katelyn Lesse（译自 The Pragmatic Engineer）
 
 原版为 The Pragmatic Engineer · How Anthropic builds software in 2026 with Katelyn Lesse（2026-11-25），小宇宙为中文 AI 配音翻译版。音频用 mlx-whisper 本地转录。新增[视频页](videos/20261130-transnational-visit-katelyn-lesse-anthropic-software-2026.md)（含 Highlights）和[Katelyn Lesse 人物页](people/katelyn-lesse.md)，回填 LLM 实用方法论、AI 与就业、AI 算力与基础设施三个主题，更新目录。新频道 slug 为 `transnational-visit`，source id 为小宇宙 eid。该播客是翻译搬运频道，未加入 watchlist。
+
+## 2026-12-14 — 摄取张小珺 #115 姚顺雨、Lex Fridman #506 Daniel Kokotajlo
+
+**张小珺 #115（2025-09-11，录制于 2025 年 5 月）**：YouTube 无字幕，取小宇宙音频用 mlx-whisper 本地转录，按 YouTube id 归档。新增[视频页](videos/20250911-zhang-xiaojun-yao-shunyu-agent-second-half.md)（含 Highlights）和[姚顺雨人物页](people/shunyu-yao.md)。他是既有页面[姚顺宇](people/yao-shunyu.md)的同级好友，两人只差一个字，两页已互相标注区分。回填 LLM OS、评估与 Benchmark、AI 商业化与价值捕获、中美 AI 生态对照四个主题。
+
+**Lex Fridman #506（2026-12-01）**：用户从小宇宙的中文 AI 配音版（跨国串门儿计划 #857）找到这期。本库没有转写配音版，而是用 fetch.py 抓取英文原版的人工字幕，时间戳对应英文原版。新增[视频页](videos/20261201-lex-daniel-kokotajlo-superintelligence-swarm.md)（含 Highlights）和[Kokotajlo 人物页](people/daniel-kokotajlo.md)，回填 LLM 安全、AI for AI、AI 与就业、中美 AI 生态对照四个主题。他对 OpenAI 的描述不是调查结论，页面逐节注明了转述与猜测。
+
+同时更新张小珺、广密、Lex Fridman、姚顺宇的人物页和目录。
+

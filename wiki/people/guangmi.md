@@ -36,3 +36,4 @@
 | 日期 | 视频 | 频道 |
 |---|---|---|
 | 2026-04-15 | [全球大模型季报第 9 集：Coding 是 AGI 第二幕、御三家真相、模型即 OS](../videos/20260415-zhang-xiaojun-guangmi-llm-quarterly-9.md) | 张小珺 |
+| 2025-09-11 | [姚顺雨：6 年 Agent 研究、人与系统、吞噬的边界](../videos/20250911-zhang-xiaojun-yao-shunyu-agent-second-half.md)（与张小珺共同主持；节目录制于 2025 年 5 月） | 张小珺 |
