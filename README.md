@@ -30,12 +30,12 @@
 <!-- STATS:BLOCK:START -->
 ## 📊 数据统计
 
-> 自动生成于 2026-12-04（每次 CI 构建刷新）。
+> 自动生成于 2026-12-14（每次 CI 构建刷新）。
 
 | 指标 | 数量 |
 |---|---|
-| 视频转录稿 | 222 |
-| 人物页 | 193 |
+| 视频转录稿 | 225 |
+| 人物页 | 195 |
 | 主题页 | 16 |
 | 关注频道 | 11（活跃 11） |
 
@@ -47,12 +47,12 @@
 | a16z (Andreessen Horowitz) | 52 |
 | All-In Podcast (Chamath, Sacks, Friedberg, Calacanis) | 28 |
 | No Priors (Sarah Guo & Elad Gil) | 21 |
-| 张小珺（商业访谈录） | 20 |
+| 张小珺（商业访谈录） | 21 |
 | Dwarkesh Patel | 13 |
 | 月球大叔（Uncle Moon） | 12 |
-| Lex Fridman | 10 |
+| Lex Fridman | 11 |
 | Andrej Karpathy | 5 |
-| 十字路口 Crossing（Koji） | 3 |
+| 十字路口 Crossing（Koji） | 4 |
 | Training Data (Sequoia Capital — Sonya Huang, Alfred Lin 等) | 1 |
 <!-- STATS:BLOCK:END -->
 
