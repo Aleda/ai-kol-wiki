@@ -22,10 +22,13 @@ sources/
     <YYYYMMDD>-<video-id>/
       transcript.md            # 带 frontmatter 的转录稿，含 [HH:MM:SS] 时间戳锚点
       speakers.md              # （可选）说话人分离 sidecar：说话占比 + 轮次表，匿名 SPEAKER_XX
+    <YYYYMMDD>-<slug>/
+      article.md               # 博客 / 文章类原文存档（带 frontmatter，无时间戳），只增不改
 wiki/
   index.md                     # 内容目录（按人物 / 主题 / 视频组织）
   log.md                       # 追加式操作日志
   people/<name>.md             # 人物页：背景、立场、观点汇总
+  people/<name>/<slug>.md      # 人物名下的文章页（博客等非视频资料）：总结 + 译文
   topics/<topic>.md            # 主题页：跨 KOL 观点综合，标注共识与分歧
   videos/<YYYYMMDD>-<kol>-<slug>.md  # 单视频页：概要 + 核心观点
 scripts/
@@ -62,6 +65,12 @@ scripts/
 3. 创建 `wiki/videos/` 页（**必须含 `## Highlights` 一节**，规则见下方「写作约定」）；更新或创建相关 `wiki/people/` 和 `wiki/topics/` 页。
 4. 维护交叉链接（相对路径 Markdown 链接）；更新 `wiki/index.md`。
 5. 在 `wiki/log.md` 追加一行操作记录。
+
+### Ingest Article（摄取博客 / 文章）
+1. 抓取原文：`curl` 拿到 HTML，截出正文容器，用 `pandoc -f html -t gfm --wrap=none` 转成 Markdown；相对图片路径改成原站绝对 URL；文字不改。存到 `sources/<author-slug>/<YYYYMMDD>-<slug>/article.md`，日期用发表日期。frontmatter 字段：`title`、`author`、`kol`、`type: blog`、`url`、`published`、`fetched`、`note`。
+2. **文件名必须是 `article.md`，不能叫 `transcript.md`**：`lint.py` 把含 `transcript.md` 的目录当作视频，会去查有没有对应的 videos 页、核时间戳锚点。文章不写进 `seen.txt` / `skipped.txt`，这两个文件只记视频 ID。
+3. 完整阅读原文，在 `wiki/people/<name>/<slug>.md` 写文章页：页首写作者（链接人物页）、原文 URL、原文存档链接，以及来历和阅读边界的说明块；然后是 `## Highlights`（规则同视频页）、`## 分节总结`；英文资料再附 `## 全文译文`（完整忠实，术语保留英文，页首注明"本库翻译，非官方译本"）。如果作者有相关视频，可以加一节「与访谈对照」，用「来源：」行声明那个视频，再照常引用时间戳。示例见 [姚顺雨《The Second Half》](wiki/people/shunyu-yao/the-second-half.md)。
+4. 在人物页加一节 `## 文章` 链接到该页；相关 topic 页补观点；`wiki/index.md` 里把文章链接追加到该人物条目的**同一行、人物链接之后**（`gen_nav.py` 只取每行第一个链接，人物链接必须在最前面，否则侧边栏会把文章当成人物）；最后在 `log.md` 追加记录。
 
 ### Backfill（给旧转录稿补分离）
 `uv run --with pyannote.audio scripts/backfill_diarization.py --dry-run` 先看范围，去掉 `--dry-run` 执行。
@@ -108,6 +117,7 @@ sidecar 怎么和转录稿对照着读，见上面 Ingest 第 2 步。
   - **一律写满 `HH:MM:SS`**，不写 `HH:MM`，更不写 `MM:SS`。这两种缩写彼此无法区分：`05:00` 既可读成 5 分 0 秒也可读成 5 小时，曾导致一整页 42 处引用被误算、全部指向同一时间点。
   - ⚠️ **锚点不代表秒级精度**：锚点间隔 60–68 秒，一个锚点标注的是**一整块约一分钟的文本**。写满秒数是为了能 grep 定位，不是说这条观点精确出现在那一秒。
   - 若某处内容超出转录稿结尾（转录稿比视频短），**保留粗略写法并注明**，不要硬套到最近的锚点上——宁可粗，也不要假精确。
+- **文章类资料用小节名定位**：文章没有时间戳，引用写成 `（§小节名）`，第一个小节标题之前的引言写 `（§引言）`。在别的页面引用文章时，写成 `（[《标题》](../people/<name>/<slug>.md) §小节名）`。**不要写指向文章页的「来源：」行**：lint 把「来源：」行当作视频信源声明，指向非视频页会让后面的时间戳变成"没有声明信源"。文章页正文（包括译文）里不要出现 `HH:MM:SS` 格式的字符串，引用视频的小节除外。
 - **区分转述与断言**：KOL 的观点写成"X 认为…"，不要写成客观事实。
 - **中美对照是本库的核心价值**：topic 页里尽量并列中美 KOL 对同一问题的看法。
 - 人物页/主题页用中文写作；专有名词、术语保留英文原文。

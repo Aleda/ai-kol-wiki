@@ -1591,7 +1591,15 @@
 来源：[张小珺 #115 / 姚顺雨](../videos/20250911-zhang-xiaojun-yao-shunyu-agent-second-half.md)
 
 - 他定义任务时的偏好是：奖励基于结果而不是过程，并且能按规则算出来，而不是基于人或模型的偏好。他认为换一种设计，几乎都会出现 reward hacking（[00:39:47]–[00:41:50]）。
-- 他认为一件事只要能被定义成考试或游戏，有了清晰的奖励和标准答案，它离被解决就不远了；真实世界难在没有标准答案（[01:44:58]–[01:45:59]）。他说自己写《The Second Half》的动机之一，就是看到刷榜太容易（[01:46:59]）。
+- 他认为一件事只要能被定义成考试或游戏，有了清晰的奖励和标准答案，它离被解决就不远了；真实世界难在没有标准答案（[01:44:58]–[01:45:59]）。他说自己写[《The Second Half》](../people/shunyu-yao/the-second-half.md)的动机之一，就是看到刷榜太容易（[01:46:59]）。
 - 他想推翻的一个基本假设是“500 个任务各跑 500 次”的评估方式：人看重的是一个人一年之后变得多好，而不是他在 100 个平行宇宙里入职第一天表现如何（[01:45:59]–[01:46:59]）。
 - 他认为“大海捞针”式的长上下文测试只是长期记忆的必要条件，不是充分条件（[01:42:54]–[01:43:55]）。
 - 可靠性和创造力需要不同的指标。编程研究常报告 pass@k，即尝试 k 次至少成功一次的概率；他说他们在 τ-bench 中提出，另一类任务要看连续 k 次都成功的概率（[00:45:54]–[00:46:56]）。
+
+## AI 的下半场：评估比训练更重要（姚顺雨《The Second Half》，2025-04）
+
+- 他认为 RL 终于能泛化之后，AI 的重心会从解决问题转向定义问题，评估比训练更重要；要问的是应该训练 AI 做什么、怎样衡量真实进展（[《The Second Half》](../people/shunyu-yao/the-second-half.md) §引言）。
+- 他指出上半场的赢家都是方法和模型，不是 benchmark：ImageNet 的引用量不到 AlexNet 的三分之一，Transformer 的主要 benchmark WMT'14 的 workshop 报告约 1,300 次引用，Transformer 超过 160,000 次（[《The Second Half》](../people/shunyu-yao/the-second-half.md) §The first half）。
+- 他认为配方已经把 benchmark hillclimbing 标准化，更难的 benchmark 也会很快被解决，所以应该质疑评估的设置，而不只是造更难的题（[《The Second Half》](../people/shunyu-yao/the-second-half.md) §The second half）。
+- 他提出"效用问题"：AI 在考试和竞赛上不断拿到金牌，世界在经济和 GDP 上却变化不大。他认为原因之一是评估设置与现实不同，举了两个例子：评估默认自动运行，而现实中 agent 要与人交互（Chatbot Arena、tau-bench）；评估默认 i.i.d.，而现实中任务是顺序完成、需要长期记忆的（[《The Second Half》](../people/shunyu-yao/the-second-half.md) §The second half）。
+- 新的玩法是为真实世界效用开发新的评估设置或任务，用配方去解或给配方加新组件，再继续循环（[《The Second Half》](../people/shunyu-yao/the-second-half.md) §The second half）。

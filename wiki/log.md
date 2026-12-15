@@ -3443,3 +3443,7 @@ YouTube 提供人工中文字幕，用 fetch.py --lang zh-Hans 直接抓取，�
 ## 2026-12-14 — 精简完整目录（index.md）的条目说明
 
 完整目录上有大量条目带着几百到几千字的说明（最长一条近 6000 字），难以浏览。本次把 `wiki/index.md` 的条目统一改短，共改动 269 条：人物条目只保留身份，主题条目保留 3–5 个关键词，视频条目只保留嘉宾与主持（部分保留期数和时长）。所有链接的名称和目标都没有改动，因此左侧导航不受影响；各页面正文没有改动。被删去的 ⚠️/✅ 标注和“值得保存”清单只从目录里移除，旧版目录保留在 git 历史中。本次没有逐条核对每条被移除的说明是否也出现在对应页面上。
+
+## 2026-12-15 — 收录姚顺雨博客《The Second Half》（译文与总结）
+
+首次收录非视频资料：姚顺雨 2025-04-10 的个人博客《The Second Half》。英文原文存档在 `sources/shunyu-yao/20250410-the-second-half/article.md`，文件名用 `article.md` 而不是 `transcript.md`，避免被 `lint.py` 当成视频、查漏写页和时间戳锚点。新建人物子目录页 `wiki/people/shunyu-yao/the-second-half.md`，含 Highlights、分节总结、与张小珺 #115 访谈的对照和全文中译（本库翻译，非官方译本）。文章没有时间戳，引用用（§小节名）定位。同步更新 `people/shunyu-yao.md`（背景链接和「文章」一节）、`topics/evaluation-and-benchmarks.md`（新增「AI 的下半场」一节）和 `index.md`。

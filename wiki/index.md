@@ -208,7 +208,7 @@
 - [Koji（杨远骋）](people/koji-crossing.md) — 十字路口 Crossing 主播、真格基金 Venture Partner
 - [Katelyn Lesse](people/katelyn-lesse.md) — Anthropic Claude 平台工程负责人
 
-- [姚顺雨](people/shunyu-yao.md) — 《The Second Half》作者，录制时为 OpenAI 研究员
+- [姚顺雨](people/shunyu-yao.md) — 《The Second Half》作者，录制时为 OpenAI 研究员；文章：[《The Second Half》译文与总结](people/shunyu-yao/the-second-half.md)
 - [Daniel Kokotajlo](people/daniel-kokotajlo.md) — AI Futures Project 执行主任、《AI 2027》主笔
 
 ## 主题
