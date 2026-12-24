@@ -35,8 +35,8 @@
 | 指标 | 数量 |
 |---|---|
 | 视频转录稿 | 225 |
-| 外链信源索引（不含全文） | 3 |
-| 人物页 | 197 |
+| 外链信源索引（不含全文） | 5 |
+| 人物页 | 199 |
 | 主题页 | 16 |
 | 关注频道 | 11（活跃 11） |
 
@@ -47,7 +47,7 @@
 | Latent Space (swyx & Alessio) | 53 |
 | a16z (Andreessen Horowitz) | 52 |
 | All-In Podcast (Chamath, Sacks, Friedberg, Calacanis) | 28 |
-| 张小珺（商业访谈录） | 22 |
+| 张小珺（商业访谈录） | 24 |
 | No Priors (Sarah Guo & Elad Gil) | 21 |
 | Dwarkesh Patel | 13 |
 | Lex Fridman | 12 |
