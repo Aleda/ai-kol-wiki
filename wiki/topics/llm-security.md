@@ -2869,3 +2869,8 @@ Arvind 给的三条战争打法里，本页认为第二条最有用（[00:19:12]
 来源：[Lex Fridman #507](../videos/20261220-lex-boris-cherny-katelyn-lesse-claude-code.md)
 - Katelyn 提及实时安全判别、沙箱、网络边界及监控（[01:46:55]），是厂商口述而非独立验证。
 - 中文节目[科技这碗饭：AI 接管劳动](../videos/20261223-tech-bowl-ai-future-civilization.md)提出失去人工决策与撤销能力的故事设定。本库将其作为治理思考而非未来预测。
+
+## 验证与撤销不能仅靠模型判断（2026-12）
+来源：[Lex Fridman #507](../videos/20261220-lex-boris-cherny-katelyn-lesse-claude-code.md)
+- 受访者口述员工版评审通过并不等于生产放行；安全架构至少区分训练、实时判别、环境边界与监控（[00:45:42]、[01:46:55]）。
+- [科技这碗饭深度导读](../videos/20261223-tech-bowl-ai-future-civilization.md)的虚构分支考察审核退化、事后检查和撤销权的丧失；编辑问题是停用系统后人还是否保有接管能力。

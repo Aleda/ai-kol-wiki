@@ -274,7 +274,7 @@
 - 2026-12-20 [#507 Boris Cherny × Katelyn Lesse：Claude Code、持续 Agent、Harness](videos/20261220-lex-boris-cherny-katelyn-lesse-claude-code.md)
 
 ### 张小珺·商业访谈录
-- 2026-12-21 [#161 丛乐：AI4S、科学工具与教育（章节导览）](videos/20261221-zhang-xiaojun-cong-le-ai4s.md)
+- 2026-12-21 [#161 丛乐：AI4S、科学工具、验证瓶颈、创业与教育（公开转写对照）](videos/20261221-zhang-xiaojun-cong-le-ai4s.md)
 - 2026-11-30 [邓煜：你会是最后的"纯人类"菲尔兹奖得主吗？](videos/20261130-zhang-xiaojun-deng-yu-fields-medal-ai-math.md)（#159，约 197 分钟）
 - 2026-03-16 [谢赛宁：从表征学习到预测大脑，与杨立昆创立 AMI](videos/20260316-zhang-xiaojun-xie-saining-world-models.md)（#133；微信编辑节选整理，非七小时全文；附完整版回听导航）
 - 2026-04-15 [广密·全球大模型季报第 9 集：Coding 是 AGI 第二幕、御三家真相、模型即 OS](videos/20260415-zhang-xiaojun-guangmi-llm-quarterly-9.md)
@@ -499,4 +499,4 @@
 - 2026-11-30 [Katelyn Lesse：Anthropic 在 2026 年如何构建软件](videos/20261130-transnational-visit-katelyn-lesse-anthropic-software-2026.md)（#848，译自 The Pragmatic Engineer）
 
 ### 科技这碗饭
-- 2026-12-23 [AI 接管劳动之后：财富分配、决策权与生活意义（章节导览）](videos/20261223-tech-bowl-ai-future-civilization.md)
+- 2026-12-23 [AI 接管劳动之后：财富分配、决策权与生活意义（完整时间线导读）](videos/20261223-tech-bowl-ai-future-civilization.md)
