@@ -4,6 +4,9 @@
 
 ## 人物
 
+- [Boris Cherny](people/boris-cherny.md) — Claude Code 创作者及负责人
+- [丛乐](people/cong-le.md) — AI4S、基因工程与科学教育
+
 - [谢赛宁（Saining Xie）](people/xie-saining.md) — AMI、表征学习与预测式世界模型
 
 
@@ -268,7 +271,10 @@
 - 2026-10-26 [#503 "我那场 colloquium 里说的每一句都错了"：三位当事领域数学家谈 OpenAI 的 700 篇、quasi-RH 与 Navier–Stokes，以及"百万美元的数学问题，与万亿美元的工程问题"](videos/20261026-lex-math-crisis-quasi-rh-navier-stokes.md)（[Steven Brunton × Ankur Moitra × Alex](people/math-crisis-panel.md)）
 - 2026-12-01 [#506 超级智能的威胁与人类文明的未来](videos/20261201-lex-daniel-kokotajlo-superintelligence-swarm.md)（Daniel Kokotajlo，220 分钟）
 
+- 2026-12-20 [#507 Boris Cherny × Katelyn Lesse：Claude Code、持续 Agent、Harness](videos/20261220-lex-boris-cherny-katelyn-lesse-claude-code.md)
+
 ### 张小珺·商业访谈录
+- 2026-12-21 [#161 丛乐：AI4S、科学工具与教育（章节导览）](videos/20261221-zhang-xiaojun-cong-le-ai4s.md)
 - 2026-11-30 [邓煜：你会是最后的"纯人类"菲尔兹奖得主吗？](videos/20261130-zhang-xiaojun-deng-yu-fields-medal-ai-math.md)（#159，约 197 分钟）
 - 2026-03-16 [谢赛宁：从表征学习到预测大脑，与杨立昆创立 AMI](videos/20260316-zhang-xiaojun-xie-saining-world-models.md)（#133；微信编辑节选整理，非七小时全文；附完整版回听导航）
 - 2026-04-15 [广密·全球大模型季报第 9 集：Coding 是 AGI 第二幕、御三家真相、模型即 OS](videos/20260415-zhang-xiaojun-guangmi-llm-quarterly-9.md)
@@ -491,3 +497,6 @@
 ### 跨国串门儿计划
 
 - 2026-11-30 [Katelyn Lesse：Anthropic 在 2026 年如何构建软件](videos/20261130-transnational-visit-katelyn-lesse-anthropic-software-2026.md)（#848，译自 The Pragmatic Engineer）
+
+### 科技这碗饭
+- 2026-12-23 [AI 接管劳动之后：财富分配、决策权与生活意义（章节导览）](videos/20261223-tech-bowl-ai-future-civilization.md)

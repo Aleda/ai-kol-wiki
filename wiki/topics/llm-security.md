@@ -2864,3 +2864,8 @@ Arvind 给的三条战争打法里，本页认为第二条最有用（[00:19:12]
 - 他主张用法律要求在 AI 公司内部常驻第三方评估人员，而不是依赖公司的善意（[00:50:21]–[00:52:24]）。
 
 本库限定：Kokotajlo 不是该事件的调查者，他对 OpenAI 的描述一部分转述 METR 的报告，一部分是他自己标明的猜测。调查者的讲述见 [Cotra 期](../videos/20260901-dwarkesh-ajeya-cotra-agent-swarm-investigation.md)。
+
+## 分层防御与自动化授权（2026-12）
+来源：[Lex Fridman #507](../videos/20261220-lex-boris-cherny-katelyn-lesse-claude-code.md)
+- Katelyn 提及实时安全判别、沙箱、网络边界及监控（[01:46:55]），是厂商口述而非独立验证。
+- 中文节目[科技这碗饭：AI 接管劳动](../videos/20261223-tech-bowl-ai-future-civilization.md)提出失去人工决策与撤销能力的故事设定。本库将其作为治理思考而非未来预测。

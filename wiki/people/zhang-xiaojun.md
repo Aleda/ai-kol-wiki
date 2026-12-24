@@ -47,3 +47,5 @@
 
 这期是节目较早的 AI 研究者访谈，录制于 2025 年 5 月，也是她第一次与[广密](guangmi.md)共同主持。她从“反叛精神”问起，听姚顺雨讲自己为什么从姚班走向 agent 研究，以及他如何看待模型能力对创业公司的“吞噬”。详见[视频页](../videos/20250911-zhang-xiaojun-yao-shunyu-agent-second-half.md)。
 
+## #161（2026-12-21）
+- [丛乐：AI4S、科学工具与教育](../videos/20261221-zhang-xiaojun-cong-le-ai4s.md)（作者章节导览，待补全文证据）。

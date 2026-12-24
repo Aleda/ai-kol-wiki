@@ -35,7 +35,7 @@ def per_channel() -> list[tuple[str, str, int]]:
     rows = []
     for k in kols:
         slug = k["slug"]
-        n = len(list((ROOT / "sources" / slug).glob("*/transcript.md")))
+        n = len({x.parent for name in ("transcript.md", "source-index.md") for x in (ROOT / "sources" / slug).glob("*/" + name)})
         rows.append((slug, k["name"], n))
     rows.sort(key=lambda r: (-r[2], r[0]))
     return rows
@@ -43,6 +43,7 @@ def per_channel() -> list[tuple[str, str, int]]:
 
 def build() -> str:
     videos = len(list((ROOT / "sources").glob("*/*/transcript.md")))
+    linked = len(list((ROOT / "sources").glob("*/*/source-index.md")))
     people = count_md("people")
     topics = count_md("topics")
     channels = per_channel()
@@ -58,11 +59,12 @@ def build() -> str:
         "| 指标 | 数量 |",
         "|---|---|",
         f"| 视频转录稿 | {videos} |",
+        f"| 外链信源索引（不含全文） | {linked} |",
         f"| 人物页 | {people} |",
         f"| 主题页 | {topics} |",
         f"| 关注频道 | {n_channels}（活跃 {active}） |",
         "",
-        "各频道已收录期数：",
+        "关注频道已收录期数（完整转录稿或外链索引，同期只计一次）：",
         "",
         "| 频道 | 期数 |",
         "|---|---|",

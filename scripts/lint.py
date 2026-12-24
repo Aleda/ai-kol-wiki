@@ -56,7 +56,7 @@ def unwikied_sources() -> list[str]:
     skipped = skipped_ids()
     missing = []
     for d in sorted(SOURCES.glob("*/*/")):
-        if not (d / "transcript.md").exists():
+        if not any((d / name).exists() for name in ("transcript.md", "source-index.md")):
             continue
         # 目录名形如 <YYYYMMDD>-<video-id>，取 id 部分
         vid = d.name.split("-", 1)[1] if "-" in d.name else d.name
@@ -108,9 +108,9 @@ def extract_links(content: str, page_rel: Path) -> list[str]:
 # 曾因此把 93 条真锚点误判成对不上。
 
 ANCHOR_RE = re.compile(r"^\[(\d\d:\d\d:\d\d)\]", re.MULTILINE)
-TRANSCRIPT_RE = re.compile(r"\]\((?:\.\./)*(sources/[^)\s]*?transcript\.md)\)")
+TRANSCRIPT_RE = re.compile(r"\]\((?:\.\./)*(sources/[^)\s]*?(?:transcript|source-index)\.md)\)")
 # 少数视频页用 frontmatter `sources: [...]` 声明转录稿
-FM_TRANSCRIPT_RE = re.compile(r"^sources:\s*\[\s*(sources/[^\]\s,]*?transcript\.md)", re.MULTILINE)
+FM_TRANSCRIPT_RE = re.compile(r"^sources:\s*\[\s*(sources/[^\]\s,]*?(?:transcript|source-index)\.md)", re.MULTILINE)
 PAREN_RE = re.compile(r"（[^（）]*）|\[[^\[\]]*\]|\([^()]*\)")
 FULL_TS_RE = re.compile(r"(?<![:\d])\d\d:\d\d:\d\d(?![:\d])")
 SOURCE_DECL_RE = re.compile(r"来源[：:]")

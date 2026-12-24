@@ -3447,3 +3447,5 @@ YouTube 提供人工中文字幕，用 fetch.py --lang zh-Hans 直接抓取，�
 ## 2026-12-15 — 收录姚顺雨博客《The Second Half》（译文与总结）
 
 首次收录非视频资料：姚顺雨 2025-04-10 的个人博客《The Second Half》。英文原文存档在 `sources/shunyu-yao/20250410-the-second-half/article.md`，文件名用 `article.md` 而不是 `transcript.md`，避免被 `lint.py` 当成视频、查漏写页和时间戳锚点。新建人物子目录页 `wiki/people/shunyu-yao/the-second-half.md`，含 Highlights、分节总结、与张小珺 #115 访谈的对照和全文中译（本库翻译，非官方译本）。文章没有时间戳，引用用（§小节名）定位。同步更新 `people/shunyu-yao.md`（背景链接和「文章」一节）、`topics/evaluation-and-benchmarks.md`（新增「AI 的下半场」一节）和 `index.md`。
+
+- 2026-12-24 | 摄取 [Lex #507](videos/20261220-lex-boris-cherny-katelyn-lesse-claude-code.md) 官方全文链接与真实时间锚点、核心技术整理；新增[丛乐 #161](videos/20261221-zhang-xiaojun-cong-le-ai4s.md)与[科技这碗饭](videos/20261223-tech-bowl-ai-future-civilization.md)第一方目录导览，明确全文尚未核验。引入外链信源时间索引（source-index.md），不将其冒充完整本地转录稿；维护人物、主题和目录，巡检锚点支持新索引文件。

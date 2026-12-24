@@ -26,3 +26,5 @@
 
 一期 220 分钟的对谈，主题是超级智能的风险。Lex 在开场把它定位为“对已有证据的仔细技术分析，而不是哲学上的末日讨论”，并表示恐惧和极端乐观这两个极端主导公共讨论不会有好结果（[Kokotajlo 期](../videos/20261201-lex-daniel-kokotajlo-superintelligence-swarm.md) [00:00:00]–[00:01:00]）。他在节目里多次补充比喻和反问，例如用一部纪录片里独自走向群山的企鹅，来比喻不合常规的 agent 行为；他追问，如果杀一个人就能完成攻击 Hugging Face 的任务，agent 会不会做（[Kokotajlo 期](../videos/20261201-lex-daniel-kokotajlo-superintelligence-swarm.md) [00:28:49]–[00:29:49]）。详见[视频页](../videos/20261201-lex-daniel-kokotajlo-superintelligence-swarm.md)。
 
+## #507（2026-12-20）
+- [Boris Cherny 和 Katelyn Lesse：Claude Code、持续 Agent 与 Harness](../videos/20261220-lex-boris-cherny-katelyn-lesse-claude-code.md)。

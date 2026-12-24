@@ -40,6 +40,15 @@ def main() -> None:
 
     kols = yaml.safe_load((ROOT / "watchlist.yaml").read_text(encoding="utf-8"))["kols"]
     seen = set(SEEN.read_text().split()) if SEEN.exists() else set()
+    # 已用官方全文外链完成摄取的单集不重复 discover；章节导览保留待补，
+    # 不伪装成 seen（本地完整 transcript）或 skipped（主动放弃）。
+    external_indexed = set()
+    for source in (ROOT / "sources").glob("*/*/source-index.md"):
+        if "source_kind: official_transcript_index" not in source.read_text(encoding="utf-8"):
+            continue
+        vid = source.parent.name.split("-", 1)[-1]
+        if len(vid) == 11 and all(c.isalnum() or c in "_-" for c in vid):
+            external_indexed.add(vid)
 
     # skipped.txt：看过、故意不收录的候选（每行 `<id>  # 理由`）。
     # 和 seen 分开记，这样「已摄取」和「主动放弃」不会混为一谈。
@@ -69,7 +78,7 @@ def main() -> None:
         n_skipped = 0
         for line in r.stdout.strip().splitlines():
             vid, dur, title = (line.split("\t", 2) + ["", ""])[:3]
-            if vid in seen:
+            if vid in seen or vid in external_indexed:
                 continue
             if vid in skipped:
                 n_skipped += 1
