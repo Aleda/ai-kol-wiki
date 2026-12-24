@@ -30,27 +30,28 @@
 <!-- STATS:BLOCK:START -->
 ## 📊 数据统计
 
-> 自动生成于 2026-12-15（每次 CI 构建刷新）。
+> 自动生成于 2026-12-24（每次 CI 构建刷新）。
 
 | 指标 | 数量 |
 |---|---|
 | 视频转录稿 | 225 |
-| 人物页 | 195 |
+| 外链信源索引（不含全文） | 3 |
+| 人物页 | 197 |
 | 主题页 | 16 |
 | 关注频道 | 11（活跃 11） |
 
-各频道已收录期数：
+关注频道已收录期数（完整转录稿或外链索引，同期只计一次）：
 
 | 频道 | 期数 |
 |---|---|
 | Latent Space (swyx & Alessio) | 53 |
 | a16z (Andreessen Horowitz) | 52 |
 | All-In Podcast (Chamath, Sacks, Friedberg, Calacanis) | 28 |
+| 张小珺（商业访谈录） | 22 |
 | No Priors (Sarah Guo & Elad Gil) | 21 |
-| 张小珺（商业访谈录） | 21 |
 | Dwarkesh Patel | 13 |
+| Lex Fridman | 12 |
 | 月球大叔（Uncle Moon） | 12 |
-| Lex Fridman | 11 |
 | Andrej Karpathy | 5 |
 | 十字路口 Crossing（Koji） | 4 |
 | Training Data (Sequoia Capital — Sonya Huang, Alfred Lin 等) | 1 |
