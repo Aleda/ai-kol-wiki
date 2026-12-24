@@ -49,3 +49,8 @@
 
 ## #161（2026-12-21）
 - [丛乐：AI4S、科学工具与教育](../videos/20261221-zhang-xiaojun-cong-le-ai4s.md)（作者阶段节点与公开机器转写对照，非审定逐字稿）。
+
+## 两场创业者访谈（补充）
+
+- [齐俊元 #160](../videos/20261211-zhang-xiaojun-qi-junyuan-personal-agent.md)：两次访谈分开看，追问收购后悔、隐私授权、主动性打扰和网络效应。
+- [吴明辉 #116](../videos/20251009-zhang-xiaojun-wu-minghui-enterprise-agentic-model.md)：把十九年创业史与企业级模型路线放在一起，追问数据所有权、垂直模型与企业自行搭建的反例。

@@ -4,6 +4,9 @@
 
 ## 人物
 
+- [齐俊元](people/qi-junyuan.md) — Teambition / Today、Personal Agent
+- [吴明辉](people/wu-minghui.md) — 明略科技、企业级 Agentic Model
+
 - [Boris Cherny](people/boris-cherny.md) — Claude Code 创作者及负责人
 - [丛乐](people/cong-le.md) — AI4S、基因工程与科学教育
 
@@ -274,6 +277,8 @@
 - 2026-12-20 [#507 Boris Cherny × Katelyn Lesse：Claude Code、持续 Agent、Harness](videos/20261220-lex-boris-cherny-katelyn-lesse-claude-code.md)
 
 ### 张小珺·商业访谈录
+- 2026-12-11 [#160 齐俊元：从 Teambition 到 Today、Personal Agent 与新网络](videos/20261211-zhang-xiaojun-qi-junyuan-personal-agent.md)
+- 2025-10-09 [#116 吴明辉：十九年创业史与企业级 Agentic Model](videos/20251009-zhang-xiaojun-wu-minghui-enterprise-agentic-model.md)
 - 2026-12-21 [#161 丛乐：AI4S、科学工具、验证瓶颈、创业与教育（公开转写对照）](videos/20261221-zhang-xiaojun-cong-le-ai4s.md)
 - 2026-11-30 [邓煜：你会是最后的"纯人类"菲尔兹奖得主吗？](videos/20261130-zhang-xiaojun-deng-yu-fields-medal-ai-math.md)（#159，约 197 分钟）
 - 2026-03-16 [谢赛宁：从表征学习到预测大脑，与杨立昆创立 AMI](videos/20260316-zhang-xiaojun-xie-saining-world-models.md)（#133；微信编辑节选整理，非七小时全文；附完整版回听导航）
