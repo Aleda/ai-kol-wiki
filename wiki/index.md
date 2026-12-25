@@ -4,6 +4,9 @@
 
 ## 人物
 
+- [李凌志](people/li-lingzhi.md) — Sand AI，MAGI 系列模型研发
+- [王佳（Sand AI）](people/wang-jia-sand-ai.md) — 训练数据与商业化
+
 - [齐俊元](people/qi-junyuan.md) — Teambition / Today、Personal Agent
 - [吴明辉](people/wu-minghui.md) — 明略科技、企业级 Agentic Model
 
@@ -493,6 +496,8 @@
 - 2026-08-25 [孟岩：我们从未看见彼此——用《智能简史》的五次突破解释人为什么看不见彼此](videos/20260825-wurenzhixiao-meng-yan-we-never-see-each-other.md)（E46，独白）
 
 ### 十字路口 Crossing（Koji）
+
+- 2026-12-23 [Sand AI：复盘 MAGI-2 的模型、系统、数据与产品关键决策](videos/20261223-crossing-sand-ai-magi-2.md)
 
 - 2026-11-24 [曾晓东：端侧 AI 正在迎来历史性拐点？](videos/20261124-crossing-zeng-xiaodong-on-device-ai-inflection.md)（无界方舟）
 - 2026-11-01 [庄明浩：RSI 来了、AI 的奇观与粗糙、巨头夹缝中的创业机会](videos/20261101-crossing-zhuang-minghao-rsi-spectacle-roughness.md)（年终复盘①）

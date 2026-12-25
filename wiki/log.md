@@ -3453,3 +3453,5 @@ YouTube 提供人工中文字幕，用 fetch.py --lang zh-Hans 直接抓取，�
 - 2026-12-24 | 按覆盖质量门槛重新研读三期：原版 [Lex #507](videos/20261220-lex-boris-cherny-katelyn-lesse-claude-code.md) 覆盖官方全文 430 个具名段落与 13 个实质章节；[丛乐 #161](videos/20261221-zhang-xiaojun-cong-le-ai4s.md) 对照公开机器转写 860 段与作者 12 章，并引入可复核段落索引，注明非作者审定稿；[科技这碗饭](videos/20261223-tech-bowl-ai-future-civilization.md) 扩展至作者完整 49 个章节定位，保留全文未取得的边界。原信源索引不改，新增索引；同步人物、主题与目录。
 
 - 2026-12-24 | 收录 [齐俊元 #160](videos/20261211-zhang-xiaojun-qi-junyuan-personal-agent.md)（939 段公开第三方对话转写、作者七章，区别 8 月与 10 月）及 [吴明辉 #116](videos/20251009-zhang-xiaojun-wu-minghui-enterprise-agentic-model.md)（583 个第三方 ASR 锚点、作者三章，上市前历史时点）。只发布原创总结、覆盖矩阵与外链定位，不重新发布逐字稿；同步人物、LLM OS、企业价值捕获与工作流主题。
+
+- 2026-12-25 | 收录[十字路口 Sand AI MAGI-2](videos/20261223-crossing-sand-ai-magi-2.md)：公开机器转写 P001–P389、作者 18 章及 MAGI-2 / Preview 两份企业技术材料对读，原创总结、证据边界、通信机制与验证合同；只存公开定位索引，不重新发布逐字稿。同步人物、主题与目录。
