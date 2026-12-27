@@ -4,6 +4,8 @@
 
 ## 人物
 
+- [Noah Shinn](people/noah-shinn.md) — Instinct，Personal Agent、信任与交易
+
 - [李凌志](people/li-lingzhi.md) — Sand AI，MAGI 系列模型研发
 - [王佳（Sand AI）](people/wang-jia-sand-ai.md) — 训练数据与商业化
 
@@ -240,6 +242,9 @@
 - [开源基础设施与治理](topics/open-source-infrastructure.md) — 公共软件底座由谁维护：基金会+公司双层结构、许可证分层、包注册表的资助缺口
 
 ## 视频
+
+### Sources with Alex Heath
+- 2026-12-10 [Noah Shinn：Instinct 的消息入口、信任与专用模型（公开部分研读）](videos/20261210-sources-noah-shinn-instinct.md)
 
 
 ### Andrej Karpathy
