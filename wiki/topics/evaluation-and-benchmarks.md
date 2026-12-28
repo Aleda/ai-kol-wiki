@@ -1603,3 +1603,10 @@
 - 他认为配方已经把 benchmark hillclimbing 标准化，更难的 benchmark 也会很快被解决，所以应该质疑评估的设置，而不只是造更难的题（[《The Second Half》](../people/shunyu-yao/the-second-half.md) §The second half）。
 - 他提出"效用问题"：AI 在考试和竞赛上不断拿到金牌，世界在经济和 GDP 上却变化不大。他认为原因之一是评估设置与现实不同，举了两个例子：评估默认自动运行，而现实中 agent 要与人交互（Chatbot Arena、tau-bench）；评估默认 i.i.d.，而现实中任务是顺序完成、需要长期记忆的（[《The Second Half》](../people/shunyu-yao/the-second-half.md) §The second half）。
 - 新的玩法是为真实世界效用开发新的评估设置或任务，用配方去解或给配方加新组件，再继续循环（[《The Second Half》](../people/shunyu-yao/the-second-half.md) §The second half）。
+
+## 物理任务时域：进度不能代替完整验收（2026-12）
+
+来源：[Sergey Levine / Dwarkesh](../videos/20261222-dwarkesh-sergey-levine-robotics.md)
+
+- 长任务时长只有在包含新组合及异常机会的情况下才有评估意义；单动作被机械重复不增加相应的通用性要求（00:55:14）。
+- [π₁ 作者实验](https://www.pi.website/download/pi1.pdf) 的 50% task progress horizon 与 METR 式完整任务成功率口径要分开。指标应并列报告独立完成率、进度、接管与合格产出成本；跨域外推仍需新任务分布上的验证。

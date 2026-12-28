@@ -14,6 +14,7 @@
 
 | 日期 | 视频 | 嘉宾 |
 |---|---|---|
+| 2026-12-22 | [通用机器人、异常恢复与持续学习](../videos/20261222-dwarkesh-sergey-levine-robotics.md) | [Sergey Levine](sergey-levine.md) |
 | 2026-05-15 | [从零重建 AlphaGo：self-play、RL 与 LLM 的未来](../videos/20260515-dwarkesh-eric-jang.md) | Eric Jang |
 | 2026-05-22 | [从逻辑门自底向上讲 AI 芯片设计](../videos/20260522-dwarkesh-reiner-pope-chip-design.md) | Reiner Pope |
 | 2026-06-04 | [AI 越强，它占经济的份额可能越小](../videos/20260604-dwarkesh-imas-trammell.md) | Alex Imas & Phil Trammell |

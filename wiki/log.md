@@ -3457,3 +3457,5 @@ YouTube 提供人工中文字幕，用 fetch.py --lang zh-Hans 直接抓取，�
 - 2026-12-25 | 收录[十字路口 Sand AI MAGI-2](videos/20261223-crossing-sand-ai-magi-2.md)：公开机器转写 P001–P389、作者 18 章及 MAGI-2 / Preview 两份企业技术材料对读，原创总结、证据边界、通信机制与验证合同；只存公开定位索引，不重新发布逐字稿。同步人物、主题与目录。
 
 - 2026-12-27 | 收录 [Sources / Noah Shinn](videos/20261210-sources-noah-shinn-instinct.md) 原版 13 章目录及 46 个可见正文块、4 个补充片段；其余 4 个缺口明确仅短摘或二手摘要，未复刻全文。新增人物页、LLM OS、价值捕获、LLM 安全主题及目录，区分 CEO 披露、独立证据与工程判断。
+
+- 2026-12-28 | 收录 [Dwarkesh / Sergey Levine](videos/20261222-dwarkesh-sergey-levine-robotics.md) 主办方十章公开全文的原创评析、可复核章节定位与 π₁ 技术报告的指标口径对照；新增人物、机器人和评估主题，保留作者结果/设想/编辑判断的边界，不重新发布转录全文。

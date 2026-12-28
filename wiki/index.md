@@ -4,6 +4,8 @@
 
 ## 人物
 
+- [Sergey Levine](people/sergey-levine.md) — Physical Intelligence、机器人基础模型与强化学习
+
 - [Noah Shinn](people/noah-shinn.md) — Instinct，Personal Agent、信任与交易
 
 - [李凌志](people/li-lingzhi.md) — Sand AI，MAGI 系列模型研发
@@ -255,6 +257,7 @@
 - 2025-02-27 [How I use LLMs](videos/20250227-karpathy-how-i-use-llms.md)
 
 ### Dwarkesh Podcast
+- 2026-12-22 [Sergey Levine：机器人自主执行、异常恢复与持续学习](videos/20261222-dwarkesh-sergey-levine-robotics.md)
 - 2026-05-15 [Eric Jang：从零重建 AlphaGo，谈 self-play、RL 与 LLM 的未来](videos/20260515-dwarkesh-eric-jang.md)
 - 2026-05-22 [Reiner Pope：从逻辑门自底向上讲 AI 芯片设计](videos/20260522-dwarkesh-reiner-pope-chip-design.md)
 - 2026-06-04 [Alex Imas & Phil Trammell：AI 越强，它占经济的份额可能越小](videos/20260604-dwarkesh-imas-trammell.md)
