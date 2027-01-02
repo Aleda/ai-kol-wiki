@@ -36,3 +36,9 @@ Altimeter Capital 合伙人，硅谷科技基金横跨一二级市场。
 - [Freda 投资札记第 2 集视频页](../videos/20260518-zhang-xiaojun-freda-investment-2.md)
 - [AI 商业化与价值捕获](../topics/ai-business-and-value-capture.md)
 - [AI 算力与基础设施](../topics/ai-infrastructure.md)
+
+## 2026-12-31 跨年访谈
+
+- Freda 自述离开 Altimeter，准备以 Kepler 名义开展一二级联动的科技基金。上文历史投资角色保留，不作为当前任职。
+- 智能提升并不机械转化成 GPU 需求：单任务算力、实际任务数量、利用率与价格均需单独建模。她的自主 Agent 算力情景是条件推演，不是订单或经营结果。
+- [跨年访谈全文研读笔记](../videos/20261231-zhang-xiaojun-freda-intelligence-deflation.md)

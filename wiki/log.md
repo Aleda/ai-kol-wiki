@@ -3459,3 +3459,5 @@ YouTube 提供人工中文字幕，用 fetch.py --lang zh-Hans 直接抓取，�
 - 2026-12-27 | 收录 [Sources / Noah Shinn](videos/20261210-sources-noah-shinn-instinct.md) 原版 13 章目录及 46 个可见正文块、4 个补充片段；其余 4 个缺口明确仅短摘或二手摘要，未复刻全文。新增人物页、LLM OS、价值捕获、LLM 安全主题及目录，区分 CEO 披露、独立证据与工程判断。
 
 - 2026-12-28 | 收录 [Dwarkesh / Sergey Levine](videos/20261222-dwarkesh-sergey-levine-robotics.md) 主办方十章公开全文的原创评析、可复核章节定位与 π₁ 技术报告的指标口径对照；新增人物、机器人和评估主题，保留作者结果/设想/编辑判断的边界，不重新发布转录全文。
+
+- 2027-01-02 | 新收录五期：[Freda](videos/20261231-zhang-xiaojun-freda-intelligence-deflation.md)、[硅谷101 E265](videos/20261221-guigu101-skydive-astra-vertical-models.md)、[沈爱翔](videos/20261212-42zhangjing-shen-aixiang-saas-agent.md)、[Koji 年度回望](videos/20261229-crossing-23-stories.md)、[Max Levchin](videos/20261229-invest-like-the-best-max-levchin-return-on-ideas.md)。原始发布方章节与公开机器稿逐章对读，保留段号、时间、哈希和证据边界，未存转录全文。更新相关人物、主题与目录。

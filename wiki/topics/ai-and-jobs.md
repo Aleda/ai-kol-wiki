@@ -2019,3 +2019,7 @@ Garry 没有反对，接着讲了 API line。**本库标注归属，因为这条
 - [科技这碗饭节目导览](../videos/20261223-tech-bowl-ai-future-civilization.md)：节目以虚构社会推演生产、产权、治理和意义，非经济预测。编辑分析：应分开衡量产出增长与分配制度。
 
 - [科技这碗饭：完整时间线导读](../videos/20261223-tech-bowl-ai-future-civilization.md)区分物质生产、所有权、收益分配和参与治理，并引出劳动、纳税、服役作为议价来源的思想实验。三种分配方式不是已验证社会方案。
+
+## 2026 年末：收入、技能和意义不能合并
+- [Freda 跨年访谈](../videos/20261231-zhang-xiaojun-freda-intelligence-deflation.md)讨论智力通缩后闲暇、财富分配与公共回报。
+- [Max Levchin](../videos/20261229-invest-like-the-best-max-levchin-return-on-ideas.md)区分职业再训练、收入替代与通过真实贡献得到的尊严。此为访谈讨论，不是劳动市场实证。

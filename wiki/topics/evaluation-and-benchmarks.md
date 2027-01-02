@@ -1610,3 +1610,7 @@
 
 - 长任务时长只有在包含新组合及异常机会的情况下才有评估意义；单动作被机械重复不增加相应的通用性要求（00:55:14）。
 - [π₁ 作者实验](https://www.pi.website/download/pi1.pdf) 的 50% task progress horizon 与 METR 式完整任务成功率口径要分开。指标应并列报告独立完成率、进度、接管与合格产出成本；跨域外推仍需新任务分布上的验证。
+
+## 规格交付与主动指出遗漏（2026-12）
+- [Max Levchin](../videos/20261229-invest-like-the-best-max-levchin-return-on-ideas.md)的个人 Max Bench 问题与[赵晨阳的自动评估](../videos/20261115-crossing-zhao-chenyang-kimi-accelerates-kimi-rsi.md)不同：前者还要求发现需求不完备的地方，后者关注给定目标的低成本反复优化。编辑建议分别测试，不把个人试用变成排行榜。
+- [Koji 年度回望](../videos/20261229-crossing-23-stories.md)保留原访谈链接，并注明转述层级；避免把同一观点当作两份独立证据。

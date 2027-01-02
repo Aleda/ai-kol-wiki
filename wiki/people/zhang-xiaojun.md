@@ -54,3 +54,6 @@
 
 - [齐俊元 #160](../videos/20261211-zhang-xiaojun-qi-junyuan-personal-agent.md)：两次访谈分开看，追问收购后悔、隐私授权、主动性打扰和网络效应。
 - [吴明辉 #116](../videos/20251009-zhang-xiaojun-wu-minghui-enterprise-agentic-model.md)：把十九年创业史与企业级模型路线放在一起，追问数据所有权、垂直模型与企业自行搭建的反例。
+
+## 2026-12-31 跨年对谈
+- [Freda：智能通缩与算力需求的两笔账](../videos/20261231-zhang-xiaojun-freda-intelligence-deflation.md)；主持人追问能力和收入之间的传导、个人 Agent 是否真正增加消费、闲暇与分配问题。

@@ -4,6 +4,14 @@
 
 ## 人物
 
+- [Max Levchin](people/max-levchin.md) — PayPal 联合创始人、Affirm CEO。
+
+- [Henry Yin](people/henry-yin.md) — 节目介绍为 MoE Capital 创始合伙人。
+
+- [黄东旭](people/huang-dongxu.md) — PingCAP 联合创始人，节目介绍为 Llama Ventures 合伙人。
+
+- [沈爱翔](people/shen-aixiang.md) — 订单来了创始人，酒店行业 SaaS。
+
 - [Sergey Levine](people/sergey-levine.md) — Physical Intelligence、机器人基础模型与强化学习
 
 - [Noah Shinn](people/noah-shinn.md) — Instinct，Personal Agent、信任与交易
@@ -288,6 +296,8 @@
 - 2026-12-20 [#507 Boris Cherny × Katelyn Lesse：Claude Code、持续 Agent、Harness](videos/20261220-lex-boris-cherny-katelyn-lesse-claude-code.md)
 
 ### 张小珺·商业访谈录
+
+- 2026-12-31 [Freda：智能通缩与算力需求的两笔账](videos/20261231-zhang-xiaojun-freda-intelligence-deflation.md)（公开机器稿，非审定）
 - 2026-12-11 [#160 齐俊元：从 Teambition 到 Today、Personal Agent 与新网络](videos/20261211-zhang-xiaojun-qi-junyuan-personal-agent.md)
 - 2025-10-09 [#116 吴明辉：十九年创业史与企业级 Agentic Model](videos/20251009-zhang-xiaojun-wu-minghui-enterprise-agentic-model.md)
 - 2026-12-21 [#161 丛乐：AI4S、科学工具、验证瓶颈、创业与教育（公开转写对照）](videos/20261221-zhang-xiaojun-cong-le-ai4s.md)
@@ -505,6 +515,8 @@
 
 ### 十字路口 Crossing（Koji）
 
+- 2026-12-29 [Koji：2026 年的 23 个故事](videos/20261229-crossing-23-stories.md)（公开机器稿，非审定）
+
 - 2026-12-23 [Sand AI：复盘 MAGI-2 的模型、系统、数据与产品关键决策](videos/20261223-crossing-sand-ai-magi-2.md)
 
 - 2026-11-24 [曾晓东：端侧 AI 正在迎来历史性拐点？](videos/20261124-crossing-zeng-xiaodong-on-device-ai-inflection.md)（无界方舟）
@@ -518,3 +530,15 @@
 
 ### 科技这碗饭
 - 2026-12-23 [AI 接管劳动之后：财富分配、决策权与生活意义（完整时间线导读）](videos/20261223-tech-bowl-ai-future-civilization.md)
+
+### 硅谷101
+
+- 2026-12-21 [硅谷101 E265：Skydive、Astra 与专业工具](videos/20261221-guigu101-skydive-astra-vertical-models.md)（公开机器稿，非审定）
+
+### 42章经
+
+- 2026-12-12 [沈爱翔：SaaS 的两次续约考验](videos/20261212-42zhangjing-shen-aixiang-saas-agent.md)（公开机器稿，非审定）
+
+### Invest Like the Best
+
+- 2026-12-29 [Max Levchin：做完原型之后，谁提出下一个问题？](videos/20261229-invest-like-the-best-max-levchin-return-on-ideas.md)（公开机器稿，非审定）
